@@ -1,0 +1,49 @@
+body {
+  font-family: Arial;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+/* Main wrapper */
+.chat-wrapper {
+  display: flex;
+  gap: 20px;
+}
+
+/* Each side */
+.chat-side {
+  width: 200px;
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+/* Label */
+.label {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Messages */
+.messages {
+  height: 200px;
+  border: 1px solid #eee;
+  margin-bottom: 10px;
+  padding: 5px;
+  overflow-y: auto;
+}
+
+/* Input area */
+.input-area {
+  display: flex;
+  gap: 5px;
+}
+
+input {
+  flex: 1;
+  padding: 5px;
+}
+
+button {
+  padding: 5px;
+}
